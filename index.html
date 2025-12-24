@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jeremy Bouma Photography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h1>Jeremy Bouma Photography</h1>
+        <div class="nav-buttons">
+            <button onclick="scrollToSection('home')">Home</button>
+            <button onclick="scrollToSection('portfolio')">Portfolio</button>
+            <button onclick="scrollToSection('contact')">Contact</button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <h2>Capturing Moments That Matter</h2>
+        <p>Professional photography for events, portraits, and more.</p>
+        <button class="primary-btn" onclick="bookNow()">Book a Session</button>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+        <h2>Portfolio</h2>
+        <div class="portfolio-buttons">
+            <button onclick="scrollToSection('portraits')">Portraits</button>
+            <button onclick="scrollToSection('sports')">Sports</button>
+            <button onclick="scrollToSection('general')">General Work</button>
+        </div>
+
+        <!-- Portraits -->
+        <div id="portraits" class="portfolio-section">
+            <h3>Portraits</h3>
+            <div class="portfolio-images">
+    <img src="images/portrait1.jpg" alt="Portrait 1" onclick="openLightbox(this.src)">
+    <img src="images/portrait2.jpg" alt="Portrait 2" onclick="openLightbox(this.src)">
+    <img src="images/portrait3.jpg" alt="Portrait 3" onclick="openLightbox(this.src)">
+</div>
+
+        </div>
+
+        <!-- Sports -->
+        <div id="sports" class="portfolio-section">
+            <h3>Sports</h3>
+    <div class="portfolio-images">
+    <img src="C:\Users\Jeremy\Downloads\107A4357-7-2 (1).jpg" alt="Sports 1" onclick="openLightbox(this.src)">
+    <img src="C:\Users\Jeremy\Downloads\IMG_0418-20.jpg" alt="Sports 2" onclick="openLightbox(this.src)">
+    <img src="C:\Users\Jeremy\Downloads\IMG_1367-2.jpg" alt="Sports 3" onclick="openLightbox(this.src)">
+</div>
+
+        </div>
+
+        <!-- General Work -->
+        <div id="general" class="portfolio-section">
+            <h3>General Work</h3>
+            <div class="portfolio-images">
+                <img src="C:\Users\Jeremy\Downloads\IMG_8627-2.jpg" alt="General 1" onclick="openLightbox(this.src)">
+                <img src="images/general2.jpg" alt="General 2" onclick="openLightbox(this.src)">
+                <img src="images/general3.jpg" alt="General 3" onclick="openLightbox(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: jboumaphoto@gmail.com</p>
+        <button onclick="copyEmail()">Copy Email</button>
+        <p>Follow me on Instagram:</p>
+        <a href="https://www.instagram.com/jboumaphoto/" target="_blank" class="instagram-btn">@jboumaphoto</a>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- Lightbox overlay -->
+<div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Full Image">
+</div>

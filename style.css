@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #111;
+    color: white;
+}
+
+nav button {
+    margin-left: 10px;
+    padding: 8px 14px;
+    border: none;
+    background-color: #444;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+nav button:hover {
+    background-color: #666;
+}
+
+section {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.hero {
+    background-color: #222;
+    color: white;
+    padding: 100px 30px;
+}
+
+.primary-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: #ff9800;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.primary-btn:hover {
+    background-color: #e68900;
+}
+
+.portfolio-buttons button {
+    margin: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+.instagram-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #308be1;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.instagram-btn:hover {
+    background-color: #3582c1;
+}
+.portfolio-section {
+    margin-top: 40px;
+}
+
+.portfolio-images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.portfolio-images img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.portfolio-images img:hover {
+    transform: scale(1.05);
+}
+#lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 8px;
+}
