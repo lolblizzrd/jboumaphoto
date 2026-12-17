@@ -1,84 +1,202 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Jeremy Bouma Photography</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>jboumaphoto — Jeremy Bouma | Maryland Photographer</title>
+  <meta name="description" content="Explore landscapes, portraits, wildlife, sports and events by Maryland photographer Jeremy Bouma. Get in touch with jboumaphoto for sessions and event coverage.">
+  <meta name="theme-color" content="#10211f">
+  <meta property="og:title" content="jboumaphoto — Jeremy Bouma">
+  <meta property="og:description" content="Maryland photographer. Portraits, sports and events close to home, landscapes and wildlife further afield.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://jboumaphoto.superoriole10.chatgpt.site/assets/social.jpg">
+  <meta property="og:image:alt" content="A glacier reflected in an Alaskan inlet. Photograph by Jeremy Bouma.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+  <script src="site.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"jboumaphoto","description":"Photography by Jeremy Bouma, based in Maryland.","email":"jboumaphoto@gmail.com","areaServed":{"@type":"State","name":"Maryland"},"founder":{"@type":"Person","name":"Jeremy Bouma","jobTitle":"Photographer"},"sameAs":["https://www.instagram.com/jboumaphoto/"],"image":"https://jboumaphoto.superoriole10.chatgpt.site/assets/social.jpg"}
+  </script>
 </head>
 <body>
-
-    <!-- NAVBAR -->
-    <nav>
-        <h1>Jeremy Bouma Photography</h1>
-        <div class="nav-buttons">
-            <button onclick="scrollToSection('home')">Home</button>
-            <button onclick="scrollToSection('portfolio')">Portfolio</button>
-            <button onclick="scrollToSection('contact')">Contact</button>
-        </div>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="aperture" viewBox="-20 -20 40 40">
+      <g fill="currentColor" stroke="none">
+        <path id="blade" d="M1.15-8.4 19.42 2.15A19.55 19.55 0 0 0 12.6-14.95L1.15-8.4Z"/>
+        <use href="#blade" transform="rotate(60)"/><use href="#blade" transform="rotate(120)"/>
+        <use href="#blade" transform="rotate(180)"/><use href="#blade" transform="rotate(240)"/><use href="#blade" transform="rotate(300)"/>
+      </g>
+    </symbol>
+    <symbol id="instagram" viewBox="0 0 24 24"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.2"/><circle cx="12" cy="12" r="4.45"/><circle cx="17.85" cy="6.25" r="1.14" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.85"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="2" y="2" width="7.7" height="7.7" rx=".7"/><rect x="14.3" y="2" width="7.7" height="7.7" rx=".7"/><rect x="2" y="14.3" width="7.7" height="7.7" rx=".7"/><rect x="14.3" y="14.3" width="7.7" height="7.7" rx=".7"/></symbol>
+    <symbol id="prev" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m5.5 9.5 6.5 6.5 6.5-6.5"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.3" width="20" height="15.4" rx="2.3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="13" rx="2"/><path d="M15.5 8V5a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2H8"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m3.5 12.5 5.8 5.8 11.3-12"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6m18 0v6h-6M3 9V3h6"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11.5v5.2M12 7.25v.4" stroke-width="2.2"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="m10 13.9 4-4M8.2 10.2l-2.8 2.7a4 4 0 0 0 5.7 5.7l2.8-2.8M10.1 8.2l2.8-2.8a4 4 0 0 1 5.7 5.7l-2.8 2.7"/></symbol>
+  </svg>
+  <a class="skip" href="#portfolio">Skip to portfolio</a>
+  <header class="mast" id="mast">
+    <div class="mast-inner pad">
+      <a href="#home" class="brand" aria-label="jboumaphoto home">
+        <svg aria-hidden="true"><use href="#aperture"/></svg>jboumaphoto
+      </a>
+      <nav class="main-links" aria-label="Main">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="mast-actions">
+        <a href="https://www.instagram.com/jboumaphoto/" target="_blank" rel="noopener noreferrer" class="social" aria-label="jboumaphoto on Instagram"><svg aria-hidden="true"><use href="#instagram"/></svg></a>
+        <a class="book" href="#contact">Book a shoot</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="menu pad" id="menu" aria-label="Mobile" hidden>
+      <a href="#home">Home</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Book a shoot</a>
+      <a href="https://www.instagram.com/jboumaphoto/" target="_blank" rel="noopener noreferrer" class="menu-instagram"><svg aria-hidden="true"><use href="#instagram"/></svg>@jboumaphoto</a>
     </nav>
-
-    <!-- HERO SECTION -->
-    <section id="home" class="hero">
-        <h2>Capturing Moments That Matter</h2>
-        <p>Professional photography for events, portraits, and more.</p>
-        <button class="primary-btn" onclick="bookNow()">Book a Session</button>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-roledescription="carousel" aria-label="Featured collections">
+      <div class="backdrop" id="backdrop">
+        <img class="cover current" data-category="landscapes" src="assets/photos/glacial-waters.webp"
+             srcset="assets/photos/glacial-waters-sm.webp 1440w, assets/photos/glacial-waters.webp 3000w" sizes="100vw"
+             alt="A glacier between two dark green mountains reflected in a still Alaskan inlet." width="3000" height="1688" fetchpriority="high">
+      </div>
+      <div class="hero-copy">
+        <div class="hero-heading" aria-live="polite" aria-atomic="true">
+          <p class="where"><svg aria-hidden="true"><use href="#pin"/></svg><span id="location">Alaska, USA</span></p>
+          <h1 id="collection-title">Landscapes</h1>
+        </div>
+        <a id="view-gallery" class="gallery-link" href="#portfolio/landscapes">
+          <svg aria-hidden="true"><use href="#grid"/></svg><span>View collection</span>
+        </a>
+      </div>
+      <div class="film" aria-label="Choose a collection" role="group">
+        <button type="button" class="round back" aria-label="Previous collection"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+        <div class="frames">
+          <button type="button" data-category="landscapes" aria-label="Landscapes" aria-pressed="true"><img src="assets/photos/glacial-waters-thumb.webp" alt=""></button>
+          <button type="button" data-category="portraits" aria-label="Portraits" aria-pressed="false"><img src="assets/photos/ocean-city-thumb.webp" alt=""></button>
+          <button type="button" data-category="wildlife" aria-label="Wildlife" aria-pressed="false"><img src="assets/photos/the-dive-thumb.webp" alt=""></button>
+          <button type="button" data-category="sports" aria-label="Sports" aria-pressed="false"><img src="assets/photos/out-of-the-tunnel-thumb.webp" alt=""></button>
+          <button type="button" data-category="events" aria-label="Events" aria-pressed="false"><img src="assets/photos/ocean-city-air-show-thumb.webp" alt=""></button>
+        </div>
+        <button type="button" class="round forward" aria-label="Next collection"><svg aria-hidden="true"><use href="#next"/></svg></button>
+      </div>
     </section>
-
-    <!-- PORTFOLIO -->
-    <section id="portfolio">
-        <h2>Portfolio</h2>
-        <div class="portfolio-buttons">
-            <button onclick="scrollToSection('portraits')">Portraits</button>
-            <button onclick="scrollToSection('sports')">Sports</button>
-            <button onclick="scrollToSection('general')">General Work</button>
+    <section class="portfolio pad" id="portfolio" aria-labelledby="work-title">
+      <div class="work-heading">
+        <h2 id="work-title">Portfolio</h2>
+        <nav class="filters" aria-label="Filter portfolio">
+          <a href="#portfolio" data-filter="highlights" aria-current="true">Highlights</a>
+          <a href="#portfolio/landscapes" data-filter="landscapes">Landscapes</a>
+          <a href="#portfolio/portraits" data-filter="portraits">Portraits</a>
+          <a href="#portfolio/wildlife" data-filter="wildlife">Wildlife</a>
+          <a href="#portfolio/sports" data-filter="sports">Sports</a>
+          <a href="#portfolio/events" data-filter="events">Events</a>
+        </nav>
+      </div>
+      <div class="sr-only" id="grid-status" role="status"></div>
+      <div id="photos" class="photos"></div>
+      <noscript>
+        <div class="fallback-photos">
+          <img src="assets/photos/through-the-mountains-sm.webp" alt="Train crossing a pass beneath the mountains.">
+          <img src="assets/photos/ocean-city-sm.webp" alt="A couple on the beach at Ocean City.">
+          <img src="assets/photos/the-dive-sm.webp" alt="A whale diving in Alaska.">
+          <img src="assets/photos/out-of-the-tunnel-sm.webp" alt="A Baltimore Ravens player appears in the smoke.">
+          <img src="assets/photos/ocean-city-air-show-sm.webp" alt="Jets over Ocean City.">
         </div>
-
-        <!-- Portraits -->
-        <div id="portraits" class="portfolio-section">
-            <h3>Portraits</h3>
-            <div class="portfolio-images">
-    <img src="images/portrait1.jpg" alt="Portrait 1" onclick="openLightbox(this.src)">
-    <img src="images/portrait2.jpg" alt="Portrait 2" onclick="openLightbox(this.src)">
-    <img src="images/portrait3.jpg" alt="Portrait 3" onclick="openLightbox(this.src)">
-</div>
-
-        </div>
-
-        <!-- Sports -->
-        <div id="sports" class="portfolio-section">
-            <h3>Sports</h3>
-    <div class="portfolio-images">
-    <img src="C:\Users\Jeremy\Downloads\107A4357-7-2 (1).jpg" alt="Sports 1" onclick="openLightbox(this.src)">
-    <img src="C:\Users\Jeremy\Downloads\IMG_0418-20.jpg" alt="Sports 2" onclick="openLightbox(this.src)">
-    <img src="C:\Users\Jeremy\Downloads\IMG_1367-2.jpg" alt="Sports 3" onclick="openLightbox(this.src)">
-</div>
-
-        </div>
-
-        <!-- General Work -->
-        <div id="general" class="portfolio-section">
-            <h3>General Work</h3>
-            <div class="portfolio-images">
-                <img src="C:\Users\Jeremy\Downloads\IMG_8627-2.jpg" alt="General 1" onclick="openLightbox(this.src)">
-                <img src="images/general2.jpg" alt="General 2" onclick="openLightbox(this.src)">
-                <img src="images/general3.jpg" alt="General 3" onclick="openLightbox(this.src)">
-            </div>
-        </div>
+      </noscript>
+      <div class="after-photos">
+        <a class="next-gallery outlined" href="#portfolio/landscapes">View landscapes</a>
+        <a href="#portfolio" class="return-gallery">All highlights</a>
+      </div>
     </section>
-
-    <!-- CONTACT -->
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: jboumaphoto@gmail.com</p>
-        <button onclick="copyEmail()">Copy Email</button>
-        <p>Follow me on Instagram:</p>
-        <a href="https://www.instagram.com/jboumaphoto/" target="_blank" class="instagram-btn">@jboumaphoto</a>
+    <section class="about pad" id="about" aria-labelledby="about-title">
+      <div class="about-inner">
+        <div class="about-photo">
+          <img src="assets/photos/behind-the-lens.webp" alt="Jeremy Bouma aiming his camera with a long telephoto lens." width="1280" height="1280" loading="lazy" decoding="async">
+        </div>
+        <div class="about-copy">
+          <p class="label">Behind the lens</p>
+          <h2 id="about-title">I’m Jeremy Bouma.</h2>
+          <p>I’m a Maryland photographer. Around here, you’ll find me on the sidelines, at the county fair, or out on the beach in Ocean City for a portrait session.</p>
+          <p>When I travel, I keep a long lens close. In Alaska, that meant watching the water for the few seconds a whale’s tail would break the surface.</p>
+          <img class="signature" src="assets/signature.webp" alt="" width="1000" height="255" loading="lazy">
+        </div>
+      </div>
     </section>
-
-    <script src="script.js"></script>
+    <section class="contact pad" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <div class="contact-copy">
+          <p class="label">Maryland, USA</p>
+          <h2 id="contact-title">Book a shoot</h2>
+          <p>Tell me a little about what you have in mind. I’ll get back to you with availability and pricing.</p>
+          <div class="address">
+            <a href="mailto:jboumaphoto@gmail.com">jboumaphoto@gmail.com</a>
+            <button type="button" aria-label="Copy email address" class="copy-address" title="Copy email address"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+            <span role="status" class="copy-status"></span>
+          </div>
+          <a href="https://www.instagram.com/jboumaphoto/" class="ig-contact" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#instagram"/></svg>@jboumaphoto</a>
+        </div>
+        <form id="inquiry" class="inquiry">
+          <label>Your name<input type="text" name="name" autocomplete="name" required maxlength="80" placeholder="First and last name"></label>
+          <label>Type of shoot
+            <span class="select-wrap"><select name="kind" required>
+              <option disabled value="" selected>Select one</option>
+              <option>Portraits</option><option>Couples</option><option>Sports</option><option>Event coverage</option><option>Print or licensing inquiry</option><option>Other</option>
+            </select><svg aria-hidden="true"><use href="#down"/></svg></span>
+          </label>
+          <label class="wide">Date and location <span class="optional">(optional)</span><input name="where" type="text" placeholder="A date or general timeframe, city or venue" maxlength="120"></label>
+          <label class="wide">Details<textarea name="message" rows="3" maxlength="650" placeholder="Who or what would you like me to photograph?"></textarea></label>
+          <div class="send wide">
+            <button class="continue" type="submit"><svg aria-hidden="true"><use href="#mail"/></svg>Continue to email</button>
+            <span>Review and send in your email app.</span>
+          </div>
+          <div class="mail-fallback wide" hidden>
+            <p role="status">If your email app didn’t open, copy your inquiry and send it to <a href="mailto:jboumaphoto@gmail.com">jboumaphoto@gmail.com</a>.</p>
+            <button type="button" class="copy-message">Copy inquiry</button><span class="draft-status" role="status"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="pad">
+    <a href="#home" class="brand" aria-label="jboumaphoto home"><svg aria-hidden="true"><use href="#aperture"/></svg>jboumaphoto</a>
+    <span>© <span id="year">2026</span> Jeremy Bouma</span>
+    <a href="#home" class="top-link">Back to top</a>
+  </footer>
+  <dialog class="viewer" id="viewer" aria-label="Photo viewer">
+    <div class="viewer-layout">
+      <div class="viewer-tools">
+        <span class="count" aria-live="polite"></span>
+        <div class="viewer-buttons">
+          <span class="link-status" role="status"></span>
+          <button type="button" class="viewer-copy" aria-label="Copy photo link" title="Copy photo link"><svg aria-hidden="true"><use href="#link"/></svg></button>
+          <button type="button" class="viewer-info" aria-label="Camera settings" aria-controls="details" aria-expanded="false" title="Camera settings"><svg aria-hidden="true"><use href="#info"/></svg></button>
+          <button type="button" class="viewer-close" aria-label="Close viewer" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+        </div>
+      </div>
+      <div class="viewer-image" id="viewer-image"></div>
+      <div class="viewer-caption">
+        <button class="round viewer-prev" aria-label="Previous photograph" type="button"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+        <div class="caption-text"><h3 id="photo-title"></h3><p id="photo-sub"></p></div>
+        <button class="round viewer-next" aria-label="Next photograph" type="button"><svg aria-hidden="true"><use href="#next"/></svg></button>
+      </div>
+      <div class="details" id="details" hidden></div>
+    </div>
+  </dialog>
+  <noscript><style>.film,.gallery-link,.filters,.after-photos,.inquiry,.copy-address,.menu-toggle{display:none}.mast{position:absolute}.contact-inner{display:block}.fallback-photos img{width:100%;margin-bottom:1rem}</style></noscript>
 </body>
 </html>
-<!-- Lightbox overlay -->
-<div id="lightbox" onclick="closeLightbox()">
-    <img id="lightbox-img" src="" alt="Full Image">
-</div>
